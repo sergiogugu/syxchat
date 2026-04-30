@@ -34,6 +34,7 @@ export default {
       });
     },
     shouldShowBanner() {
+      if (this.globalConfig.installationName !== "Chatwoot") return false; // SYX: oculta banner em instâncias white-label
       return (
         !this.userDismissedBanner &&
         this.globalConfig.displayManifest &&
